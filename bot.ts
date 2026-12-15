@@ -41,7 +41,7 @@ const mainKeyboard = Keyboard.inlineKeyboard([
   [
     Keyboard.button.link(
       '📍 Узнать адрес ближайшего укрытия',
-      'https://maps29.ru/orbismap/public_map/geoportal29/shelt_population_shelter_locations/#/map/39.806865,64.549972/15/10979'
+      'https://maps29.ru/map/shelt_population_shelter_locations/#/map'
     ),
   ],
   [
